@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HandsAI</string>
+    <string name="accessibility_description">Reads visible interface elements when you enable HandsAI, and performs actions you explicitly request.</string>
+</resources>
